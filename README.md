@@ -1,93 +1,122 @@
-# Portfolio
-## Objective
-I am a final year student majoring in Information Technology, seeking opportunities to apply my knowledge and develop practical skills in programming and software development. Additionally, I aim to enhance my own abilities.
+# 👨‍💻 Huỳnh Lâm Duy — Backend Developer
 
-## Experience
-### Language:
-- Python, PHP, JavaScript, C#, SQL
+Hi! I’m **Duy**, a Junior Backend Developer with over one year of experience building backend systems and RESTful APIs using **Python (FastAPI & Django)**.  
 
-### Framework/Flatforms:
-- Django
-- ReactJS
-- ASP.NET MVC
+I enjoy designing clean backend architectures, working with relational databases, deploying applications, and contributing to CI/CD pipelines. Most of my work involves **real-world production systems**, not just learning projects.
 
-### Database:
+---
+
+## 🎯 Objective
+To continue growing as a Backend Developer by building scalable, secure, and maintainable backend systems — while constantly learning and improving.
+
+---
+
+## 🛠 Tech Stack
+
+### 🔹 Languages & Backend
+- Python (**FastAPI, Django**)
+- C# (.NET)
+
+### 🔹 Databases
+- PostgreSQL
 - MySQL
-- MS SQL Server
+- MSSQL  
+- **ORMs:** SQLAlchemy, Django ORM
 
-### Design:
-- **Languge**: HTML, CSS
-- **Tool**: Figma
+### 🔹 DevOps & Deployment
+- Docker
+- Nginx
+- AWS (deployment experience)
+- GitLab CI/CD (test & deploy pipelines)
 
-### English: 
-- **TOEIC:  700**
+### 🔹 Monitoring & Observability
+- Grafana
+- Loki
+- Tempo
+- OpenTelemetry (**integration & tracing usage**)
 
-### Others:
-- Good understanding of OOP methodologies, SOLID principles, and design pattern
-- Capable of working independently and understanding the importance of teamwork to achieve common goals.
-- Possess strong logical thinking and problem-solving skills to find effective solutions.
-- Always ready to learn and quickly grasp new technologies to apply to projects.
-- Experienced with Ubuntu, Fedora
-- Experienced with Git, Github
+### 🔹 Architecture & Principles
+- REST API design  
+- Microservices & Monolithic concepts  
+- Design Patterns (**Factory, Strategy**)  
+- OOP & SOLID principles  
 
-## Projects
-### Chat Room
-- **Team Members:** 1
-- **Description:** a web app for users chating with others,  authentication, create and manage room, topic, manage profile.
-- **Tools:**  Visual Studio.
-- **Languages and Technologies:** Django ( python )
-- **GitHub Link:** [Book Store](https://github.com/DuyHuynh153/Chat-Room.git)
-- **Role:**
-  - Database structure using Django models
-  - Implement user authentication and authorization
-  - Design and build functionalities for creating, managing, and joining chat rooms, user profile
- 
-### Book Store
-- **Team Members:** 4
-- **Description:** A project to manage a book store based on the MVC model, allowing customers to purchase and pay for books online.
-- **Tools:** Xampp, Visual Studio.
-- **Languages and Technologies:** C#, MVC, .NET, MySQL.
-- **GitHub Link:** [Book Store](https://github.com/aydachettit/BookStore_project.git)
-- **Role:**
-  - Design and management database schema to store Employee, Bill with Entity Framework
-  - Bulilt Customer Bills functionalities with ASP.NET MVC 
+### 🔹 Tools
+- Git, GitHub, GitLab  
+- Linux  
+- Playwright (testing)
 
-### Rock-paper-Scissor Online
-- **Team Members:** 1
-- **Description:** This repository contains a simple implementation of the classic Rock Paper Scissors game built using Python sockets for online multiplayer functionality.
-- **Tools:** Visual Studio Code 
-- **Languages and Technologies:** Python3, Pygame, socket
-- **GitHub Link:** [Rock-paper-Scissor](https://github.com/DuyHuynh153/online-simple-game.git)
-- **Role:** Design UI, Built Logic, socket management.
-### Weather App
-- **Team Members:** 1
-- **Description:** An app providing current weather information of cities worldwide.
-- **Tools:** Visual Studio Code (vscode).
-- **Languages and Technologies:** HTML5, CSS, JavaScript, ReactJs
-- **GitHub Link:** [Weather App](https://github.com/DuyHuynh153/Weather-App.git)
-- **Role:** Building UI. Implementing the functionality to search for weather in cities worldwide by calling API.
+---
 
-### Tetris
-- **Team Members:** 1
-- **Description:** Tetris is a block-stacking game built using the Pygame library of Python.
-- **Tools:** Visual Studio Code (vscode).
-- **Languages and Technologies:** Python3, Pygame(library)
-- **GitHub Link:** [Tetris](https://github.com/DuyHuynh153/Tetris.git)
-- **Role:** Creating UI for blocks, building movement logic, scoring logic.
+## 📌 Featured Projects
 
-### Laptop Store
-- **Team Members:** 4
-- **Description:** This project is an online laptop store, where customer purchase and payment information is stored in the database on Xampp.
-- **Tools:** Xampp, Visual Studio Code (vscode).
-- **Languages and Technologies:** HTML, CSS, Javascript, PHP, Ajax
-- **GitHub Link:** [Laptop Store](https://github.com/NgKhacDuy/laptopSeller.git)
-- **Role:** Building UI for homepage, product detail page. Implementing product management functionality using JavaScript (with Ajax).
+### 🚑 Herely — Healthcare Management Platform
+**Backend:** Django • **DB:** PostgreSQL • **Other:** Pusher, AWS, Nginx  
+**Team Size:** 3  
 
-## Contact
+A healthcare platform that allows clinics and pharmacies to manage users, permissions, appointments, billing, and invoices.
 
-If you are interested or have suitable internship opportunities, please contact:
-- Name: Huỳnh Lâm Duy
-- Email: hlduy1503@gmail.com
-- Phone Number: +84 384 674 871
+**My role**
+- Designed and optimized database schemas & relationships  
+- Built REST APIs (Authentication, Appointments, Billing, Permissions, etc.)
+- Applied **Factory & Strategy design patterns** for permission handling  
+- Built safe data migration & background commands  
+- Integrated **real-time notifications (Pusher)**  
+- Contributed to **CI/CD deployment workflow**  
 
-Thank you!
+🔗 *(Demo credentials available on request)*  
+
+---
+
+### 🔗 Speadsta — Referral & Sales Performance Platform
+**Backend:** FastAPI • **DB:** PostgreSQL • **Other:** Stripe, Grafana, Pusher, OpenTelemetry  
+**Team Size:** 7  
+
+A platform to manage referral programs and sales performance for companies.
+
+**My role**
+- Designed backend architecture and reusable API modules  
+- Built core APIs:
+  - Authentication & Authorization
+  - Referral & Reward Management
+  - Company configuration modules
+- Developed **internal Python authentication package**
+- Implemented **Playwright automation testing**
+- Integrated **Stripe payments**
+- Enabled **OpenTelemetry tracing & observability**
+- Built **real-time notifications via Pusher**
+- Contributed to **CI/CD pipeline improvements**
+
+---
+
+### 🌾 Hay2U — Agricultural eCommerce Platform
+**Backend:** FastAPI • **DB:** PostgreSQL • **Other:** Grafana, Pusher  
+**Team Size:** 4  
+
+Platform for buying & selling hay and bale products online.
+
+**My role**
+- Designed database schema & backend architecture  
+- Built APIs for authentication, product & profile management  
+- Designed **checkout & transaction workflows**
+- Integrated **Pusher notifications**
+- Assisted with **CI/CD setup & deployment**
+
+## 💡 Strengths
+✔ Strong backend foundation  
+✔ Experience with production systems  
+✔ CI/CD & deployment exposure  
+✔ Database & schema design  
+✔ Problem-solving mindset  
+✔ Fast learner & good teamwork  
+
+---
+
+## 📫 Contact
+**Email:** hlduy1503@gmail.com  
+**Phone:** +84 384 674 871  
+**LinkedIn:** linkedin.com/in/huynhlamduy153  
+
+---
+
+⭐ *Thanks for visiting my portfolio — feel free to explore my repositories!*
