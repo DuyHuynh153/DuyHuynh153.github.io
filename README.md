@@ -1,122 +1,82 @@
-# 👨‍💻 Huỳnh Lâm Duy — Backend Developer
+# Huynh Lam Duy — Backend Engineer
 
-Hi! I’m **Duy**, a Junior Backend Developer with over one year of experience building backend systems and RESTful APIs using **Python (FastAPI & Django)**.  
+Ho Chi Minh City, Vietnam  
+[hlduy1503@gmail.com](mailto:hlduy1503@gmail.com) | [linkedin.com/in/huynhlamduy153](https://linkedin.com/in/huynhlamduy153)
 
-I enjoy designing clean backend architectures, working with relational databases, deploying applications, and contributing to CI/CD pipelines. Most of my work involves **real-world production systems**, not just learning projects.
+## Professional Summary
 
----
+Backend Engineer with experience building enterprise applications using Python, Django, and FastAPI. Experienced in REST API development, relational and NoSQL database integration, deployment workflows, and AWS services. Hands-on exposure to event-driven data synchronization, background job scheduling, appointment availability logic, application monitoring, and AI-powered application features.
 
-## 🎯 Objective
-To continue growing as a Backend Developer by building scalable, secure, and maintainable backend systems — while constantly learning and improving.
+## Technical Skills
 
----
+- **Backend:** Python, Django, FastAPI, REST APIs
+- **Databases:** PostgreSQL, MySQL, MSSQL, MongoDB, DynamoDB
+- **Cloud & Infrastructure:** AWS, SQS, Lambda, Terraform, Docker, Nginx
+- **ORM & Migrations:** SQLAlchemy, Alembic
+- **Observability:** New Relic, Splunk, OpenTelemetry, Grafana
+- **Testing & CI/CD:** Unit Testing, Integration Testing, Playwright, GitHub Actions, GitLab CI/CD
+- **Other:** Git, Linux, Microservices concepts, Design Patterns, APScheduler
 
-## 🛠 Tech Stack
+## Professional Experience
 
-### 🔹 Languages & Backend
-- Python (**FastAPI, Django**)
-- C# (.NET)
+### FPT Software | Software Engineer
 
-### 🔹 Databases
-- PostgreSQL
-- MySQL
-- MSSQL  
-- **ORMs:** SQLAlchemy, Django ORM
+*Feb 2026 – Present*
 
-### 🔹 DevOps & Deployment
-- Docker
-- Nginx
-- AWS (deployment experience)
-- GitLab CI/CD (test & deploy pipelines)
+**Project: Enterprise Contracting Platform — Package Management & AI Chatbot**
 
-### 🔹 Monitoring & Observability
-- Grafana
-- Loki
-- Tempo
-- OpenTelemetry (**integration & tracing usage**)
+- Developed backend features for managing contract configuration packages and deploying them across DEV and QA environments.
+- Implemented deployment validation and failure handling, with downstream records created only after successful processing.
+- Integrated legacy Oracle configuration data with MongoDB and PostgreSQL to support package management and deployment workflows.
+- Implemented transaction and row-level locking safeguards to prevent duplicate package creation during concurrent requests.
+- Implemented event-driven data synchronization from Oracle to DynamoDB using a post-commit signal, Amazon SQS, and AWS Lambda.
+- Contributed to an AI-powered chatbot using AWS Bedrock and Anthropic Claude, including WebSocket communication and session recovery.
+- Implemented secure file downloads through Amazon S3 and supported AWS WAF, Terraform-based infrastructure automation, and CI/CD workflows.
+- Integrated application monitoring and error notifications using New Relic, Splunk, Slack, and PagerDuty.
 
-### 🔹 Architecture & Principles
-- REST API design  
-- Microservices & Monolithic concepts  
-- Design Patterns (**Factory, Strategy**)  
-- OOP & SOLID principles  
+### Automate Solutions Ltd | Backend Developer
 
-### 🔹 Tools
-- Git, GitHub, GitLab  
-- Linux  
-- Playwright (testing)
+*Apr 2025 – Jan 2026*
 
----
+**Project: Enterprise Referral & Sales Performance Platform**
 
-## 📌 Featured Projects
+- Developed backend APIs for authentication, authorization, referral management, reward processing, and company-level configuration.
+- Built a reusable Python authentication package to share authentication functionality across backend modules.
+- Integrated Stripe for subscription management and online payment processing.
+- Implemented application monitoring and distributed tracing with OpenTelemetry.
+- Developed real-time notification features and automated integration tests using Playwright.
+- Contributed to backend architecture, reusable API structures, team coordination, and CI/CD workflow improvements.
 
-### 🚑 Herely — Healthcare Management Platform
-**Backend:** Django • **DB:** PostgreSQL • **Other:** Pusher, AWS, Nginx  
-**Team Size:** 3  
+**Project: Hay2U — Agricultural eCommerce Platform** (*Dec 2024 – Apr 2025*)
 
-A healthcare platform that allows clinics and pharmacies to manage users, permissions, appointments, billing, and invoices.
+- Designed backend architecture and reusable RESTful API structures.
+- Developed core APIs for authentication, authorization, product, and profile management.
+- Implemented secure checkout and transaction workflows.
+- Integrated real-time notifications using Pusher.
+- Improved API consistency, reliability, and performance.
 
-**My role**
-- Designed and optimized database schemas & relationships  
-- Built REST APIs (Authentication, Appointments, Billing, Permissions, etc.)
-- Applied **Factory & Strategy design patterns** for permission handling  
-- Built safe data migration & background commands  
-- Integrated **real-time notifications (Pusher)**  
-- Contributed to **CI/CD deployment workflow**  
+## Personal Project
 
-🔗 *(Demo credentials available on request)*  
+### Herely | Freelance Backend Developer
 
----
+**Project: Healthcare Management Platform**
 
-### 🔗 Speadsta — Referral & Sales Performance Platform
-**Backend:** FastAPI • **DB:** PostgreSQL • **Other:** Stripe, Grafana, Pusher, OpenTelemetry  
-**Team Size:** 7  
+- Developed backend services for clinics and pharmacies to manage users, appointments, billing, and invoices.
+- Designed and maintained relational database schemas and built REST APIs for authentication, authorization, appointments, billing, and role-based access control.
+- Designed a dynamic form-generation workflow that maps data from patient, practitioner, clinic, and related records into configurable form fields, then delivers the forms to patients or other users.
+- Implemented appointment availability generation based on each clinic's local time zone and operating hours, with conflict detection across clinic members.
+- Used Django signals to schedule background jobs with APScheduler and SQLAlchemy-backed job storage; added recurring safety-net jobs and template-based email delivery with file attachments.
+- Implemented flexible permission management using the Strategy Design Pattern.
+- Developed data migration scripts, management commands, and real-time notifications for application workflows.
 
-A platform to manage referral programs and sales performance for companies.
+## Education
 
-**My role**
-- Designed backend architecture and reusable API modules  
-- Built core APIs:
-  - Authentication & Authorization
-  - Referral & Reward Management
-  - Company configuration modules
-- Developed **internal Python authentication package**
-- Implemented **Playwright automation testing**
-- Integrated **Stripe payments**
-- Enabled **OpenTelemetry tracing & observability**
-- Built **real-time notifications via Pusher**
-- Contributed to **CI/CD pipeline improvements**
+**Saigon University** — Bachelor's Degree in Software Engineering | 2020 – 2025
 
----
+## Languages
 
-### 🌾 Hay2U — Agricultural eCommerce Platform
-**Backend:** FastAPI • **DB:** PostgreSQL • **Other:** Grafana, Pusher  
-**Team Size:** 4  
+English — IELTS 6.5
 
-Platform for buying & selling hay and bale products online.
+## Certificate
 
-**My role**
-- Designed database schema & backend architecture  
-- Built APIs for authentication, product & profile management  
-- Designed **checkout & transaction workflows**
-- Integrated **Pusher notifications**
-- Assisted with **CI/CD setup & deployment**
-
-## 💡 Strengths
-✔ Strong backend foundation  
-✔ Experience with production systems  
-✔ CI/CD & deployment exposure  
-✔ Database & schema design  
-✔ Problem-solving mindset  
-✔ Fast learner & good teamwork  
-
----
-
-## 📫 Contact
-**Email:** hlduy1503@gmail.com  
-**Phone:** +84 384 674 871  
-**LinkedIn:** linkedin.com/in/huynhlamduy153  
-
----
-
-⭐ *Thanks for visiting my portfolio — feel free to explore my repositories!*
+Claude Certified Architect - Foundation
